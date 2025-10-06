@@ -80,19 +80,19 @@ pub struct FlowTrackingDataSerializer {
 }
 
 impl From<FlowTrackingDataSerializer> for FlowTrackingData {
-    fn from(flow_tracking_data_serialer: FlowTrackingDataSerializer) -> FlowTrackingData {
+    fn from(flow_tracking_data_serializer: FlowTrackingDataSerializer) -> FlowTrackingData {
         FlowTrackingData {
-            ap_tracking: flow_tracking_data_serialer.ap_tracking,
-            reference_ids: flow_tracking_data_serialer.reference_ids,
+            ap_tracking: flow_tracking_data_serializer.ap_tracking,
+            reference_ids: flow_tracking_data_serializer.reference_ids,
         }
     }
 }
 
 impl From<FlowTrackingData> for FlowTrackingDataSerializer {
-    fn from(flow_tracking_data_serialer: FlowTrackingData) -> FlowTrackingDataSerializer {
+    fn from(flow_tracking_data: FlowTrackingData) -> FlowTrackingDataSerializer {
         FlowTrackingDataSerializer {
-            ap_tracking: flow_tracking_data_serialer.ap_tracking,
-            reference_ids: flow_tracking_data_serialer.reference_ids,
+            ap_tracking: flow_tracking_data.ap_tracking,
+            reference_ids: flow_tracking_data.reference_ids,
         }
     }
 }
@@ -132,31 +132,31 @@ pub(crate) struct IdentifierSerializer {
 }
 
 impl From<IdentifierSerializer> for Identifier {
-    fn from(identifier_serialer: IdentifierSerializer) -> Identifier {
+    fn from(identifier_serializer: IdentifierSerializer) -> Identifier {
         Self {
-            pc: identifier_serialer.pc,
-            type_: identifier_serialer.type_,
-            value: identifier_serialer.value,
-            full_name: identifier_serialer.full_name,
-            members: identifier_serialer.members,
-            cairo_type: identifier_serialer.cairo_type,
-            size: identifier_serialer.size,
-            destination: identifier_serialer.destination,
+            pc: identifier_serializer.pc,
+            type_: identifier_serializer.type_,
+            value: identifier_serializer.value,
+            full_name: identifier_serializer.full_name,
+            members: identifier_serializer.members,
+            cairo_type: identifier_serializer.cairo_type,
+            size: identifier_serializer.size,
+            destination: identifier_serializer.destination,
         }
     }
 }
 
 impl From<Identifier> for IdentifierSerializer {
-    fn from(identifier_serialer: Identifier) -> IdentifierSerializer {
+    fn from(identifier: Identifier) -> IdentifierSerializer {
         IdentifierSerializer {
-            pc: identifier_serialer.pc,
-            type_: identifier_serialer.type_,
-            value: identifier_serialer.value,
-            full_name: identifier_serialer.full_name,
-            members: identifier_serialer.members,
-            cairo_type: identifier_serialer.cairo_type,
-            size: identifier_serialer.size,
-            destination: identifier_serialer.destination,
+            pc: identifier.pc,
+            type_: identifier.type_,
+            value: identifier.value,
+            full_name: identifier.full_name,
+            members: identifier.members,
+            cairo_type: identifier.cairo_type,
+            size: identifier.size,
+            destination: identifier.destination,
         }
     }
 }
